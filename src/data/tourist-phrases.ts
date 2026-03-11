@@ -1,0 +1,107 @@
+import { PhraseCategory } from "@/types";
+
+export const touristPhrases: PhraseCategory[] = [
+  {
+    id: "greetings",
+    label: "Greetings",
+    icon: "👋",
+    phrases: [
+      { id: "g1", english: "Hello", romaji: "konnichiwa", syllables: ["kon", "ni", "chi", "wa"] },
+      { id: "g2", english: "Good morning", romaji: "ohayou gozaimasu", syllables: ["o", "ha", "you", "go", "za", "i", "ma", "su"] },
+      { id: "g3", english: "Good evening", romaji: "konbanwa", syllables: ["kon", "ban", "wa"] },
+      { id: "g4", english: "Goodbye", romaji: "sayounara", syllables: ["sa", "you", "na", "ra"] },
+      { id: "g5", english: "See you later", romaji: "mata ne", syllables: ["ma", "ta", "ne"] },
+      { id: "g6", english: "Nice to meet you", romaji: "hajimemashite", syllables: ["ha", "ji", "me", "ma", "shi", "te"] },
+      { id: "g7", english: "How are you?", romaji: "ogenki desu ka", syllables: ["o", "gen", "ki", "de", "su", "ka"] },
+    ],
+  },
+  {
+    id: "restaurants",
+    label: "Restaurants",
+    icon: "🍜",
+    phrases: [
+      { id: "r1", english: "A table for two, please", romaji: "futari desu", syllables: ["fu", "ta", "ri", "de", "su"] },
+      { id: "r2", english: "The menu, please", romaji: "menyuu o kudasai", syllables: ["me", "nyuu", "o", "ku", "da", "sa", "i"] },
+      { id: "r3", english: "This one, please", romaji: "kore o kudasai", syllables: ["ko", "re", "o", "ku", "da", "sa", "i"] },
+      { id: "r4", english: "Water, please", romaji: "omizu kudasai", syllables: ["o", "mi", "zu", "ku", "da", "sa", "i"] },
+      { id: "r5", english: "The check, please", romaji: "okaikei kudasai", syllables: ["o", "ka", "i", "ke", "i", "ku", "da", "sa", "i"] },
+      { id: "r6", english: "It was delicious", romaji: "oishikatta desu", syllables: ["o", "i", "shi", "ka", "tta", "de", "su"] },
+      { id: "r7", english: "I can't eat this (allergy)", romaji: "kore wa taberaremasen", syllables: ["ko", "re", "wa", "ta", "be", "ra", "re", "ma", "sen"] },
+    ],
+  },
+  {
+    id: "directions",
+    label: "Directions",
+    icon: "🗺️",
+    phrases: [
+      { id: "d1", english: "Where is...?", romaji: "...wa doko desu ka", syllables: ["wa", "do", "ko", "de", "su", "ka"] },
+      { id: "d2", english: "The train station", romaji: "eki", syllables: ["e", "ki"] },
+      { id: "d3", english: "Turn right", romaji: "migi ni magatte kudasai", syllables: ["mi", "gi", "ni", "ma", "ga", "tte", "ku", "da", "sa", "i"] },
+      { id: "d4", english: "Turn left", romaji: "hidari ni magatte kudasai", syllables: ["hi", "da", "ri", "ni", "ma", "ga", "tte", "ku", "da", "sa", "i"] },
+      { id: "d5", english: "Go straight", romaji: "massugu itte kudasai", syllables: ["ma", "ssu", "gu", "i", "tte", "ku", "da", "sa", "i"] },
+      { id: "d6", english: "Is it far?", romaji: "tooi desu ka", syllables: ["to", "o", "i", "de", "su", "ka"] },
+    ],
+  },
+  {
+    id: "shopping",
+    label: "Shopping",
+    icon: "🛍️",
+    phrases: [
+      { id: "s1", english: "How much is this?", romaji: "kore wa ikura desu ka", syllables: ["ko", "re", "wa", "i", "ku", "ra", "de", "su", "ka"] },
+      { id: "s2", english: "Too expensive", romaji: "takai desu", syllables: ["ta", "ka", "i", "de", "su"] },
+      { id: "s3", english: "I'll take this", romaji: "kore o kudasai", syllables: ["ko", "re", "o", "ku", "da", "sa", "i"] },
+      { id: "s4", english: "Do you have a smaller one?", romaji: "motto chiisai no wa arimasu ka", syllables: ["mo", "tto", "chi", "i", "sa", "i", "no", "wa", "a", "ri", "ma", "su", "ka"] },
+      { id: "s5", english: "Can I pay by card?", romaji: "kaado de haraemasuka", syllables: ["kaa", "do", "de", "ha", "ra", "e", "ma", "su", "ka"] },
+    ],
+  },
+  {
+    id: "transportation",
+    label: "Transport",
+    icon: "🚃",
+    phrases: [
+      { id: "t1", english: "One ticket to..., please", romaji: "...made kippu o ichimai kudasai", syllables: ["ma", "de", "ki", "ppu", "o", "i", "chi", "ma", "i", "ku", "da", "sa", "i"] },
+      { id: "t2", english: "Which platform?", romaji: "nanban hoomu desu ka", syllables: ["nan", "ban", "hoo", "mu", "de", "su", "ka"] },
+      { id: "t3", english: "Does this go to...?", romaji: "kore wa...ni ikimasu ka", syllables: ["ko", "re", "wa", "ni", "i", "ki", "ma", "su", "ka"] },
+      { id: "t4", english: "Next stop, please", romaji: "tsugi no teiryuujo desu", syllables: ["tsu", "gi", "no", "te", "i", "ryuu", "jo", "de", "su"] },
+      { id: "t5", english: "Taxi!", romaji: "takushii!", syllables: ["ta", "ku", "shii"] },
+    ],
+  },
+  {
+    id: "emergencies",
+    label: "Emergency",
+    icon: "🆘",
+    phrases: [
+      { id: "e1", english: "Help!", romaji: "tasukete!", syllables: ["ta", "su", "ke", "te"] },
+      { id: "e2", english: "Please call an ambulance", romaji: "kyuukyuusha o yonde kudasai", syllables: ["kyuu", "kyuu", "sha", "o", "yon", "de", "ku", "da", "sa", "i"] },
+      { id: "e3", english: "I'm lost", romaji: "michi ni mayoimashita", syllables: ["mi", "chi", "ni", "ma", "yo", "i", "ma", "shi", "ta"] },
+      { id: "e4", english: "I don't understand", romaji: "wakarimasen", syllables: ["wa", "ka", "ri", "ma", "sen"] },
+      { id: "e5", english: "Do you speak English?", romaji: "eigo wa hanasemasu ka", syllables: ["e", "i", "go", "wa", "ha", "na", "se", "ma", "su", "ka"] },
+    ],
+  },
+  {
+    id: "hotels",
+    label: "Hotels",
+    icon: "🏨",
+    phrases: [
+      { id: "h1", english: "I have a reservation", romaji: "yoyaku shiteimasu", syllables: ["yo", "ya", "ku", "shi", "te", "i", "ma", "su"] },
+      { id: "h2", english: "Check-in, please", romaji: "chekkuin onegaishimasu", syllables: ["che", "kku", "in", "o", "ne", "ga", "i", "shi", "ma", "su"] },
+      { id: "h3", english: "Check-out, please", romaji: "chekkuauto onegaishimasu", syllables: ["che", "kku", "au", "to", "o", "ne", "ga", "i", "shi", "ma", "su"] },
+      { id: "h4", english: "What time is breakfast?", romaji: "choushoku wa nanji desu ka", syllables: ["chou", "sho", "ku", "wa", "nan", "ji", "de", "su", "ka"] },
+      { id: "h5", english: "Wi-Fi password, please", romaji: "waifai no pasuwaado o oshiete kudasai", syllables: ["wai", "fai", "no", "pa", "su", "waa", "do", "o", "o", "shi", "e", "te", "ku", "da", "sa", "i"] },
+    ],
+  },
+  {
+    id: "politeness",
+    label: "Polite",
+    icon: "🙏",
+    phrases: [
+      { id: "p1", english: "Thank you", romaji: "arigatou gozaimasu", syllables: ["a", "ri", "ga", "tou", "go", "za", "i", "ma", "su"] },
+      { id: "p2", english: "Excuse me / Sorry", romaji: "sumimasen", syllables: ["su", "mi", "ma", "sen"] },
+      { id: "p3", english: "Please (when asking)", romaji: "onegaishimasu", syllables: ["o", "ne", "ga", "i", "shi", "ma", "su"] },
+      { id: "p4", english: "You're welcome", romaji: "dou itashimashite", syllables: ["dou", "i", "ta", "shi", "ma", "shi", "te"] },
+      { id: "p5", english: "I'm sorry (apology)", romaji: "gomennasai", syllables: ["go", "men", "na", "sa", "i"] },
+      { id: "p6", english: "Yes", romaji: "hai", syllables: ["ha", "i"] },
+      { id: "p7", english: "No", romaji: "iie", syllables: ["i", "i", "e"] },
+    ],
+  },
+];
